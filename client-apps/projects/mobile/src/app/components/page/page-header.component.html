@@ -1,0 +1,9 @@
+<div class="flex flex-row w-full items-center justify-between">
+    <button (click)="onLeftActionClick()" class="w-8 p-1 cursor-pointer text-gray-600 hover:shadow-lg hover:rounded-full hover:text-gray-900">
+        <app-icon-left-chevron></app-icon-left-chevron>
+    </button>
+    <span class="text-lg">{{ label }}</span>
+    <button (click)="onRightActionClick()" class="w-8 p-1 cursor-pointer text-gray-600 hover:shadow-lg hover:rounded-full hover:text-gray-900">
+        <app-icon-checkmark></app-icon-checkmark>
+    </button>
+</div>

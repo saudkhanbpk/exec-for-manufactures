@@ -1,0 +1,11 @@
+<app-dashboard-layout [title]="'Orders'">
+    <app-tab-container 
+        [tabs]="tabs" 
+        [activeTab]="activeTab"
+        [searchPlaceholder]="'Search orders...'"
+        (tabChange)="onTabChange($event)"
+        (search)="onSearch($event)"
+    >
+        <router-outlet></router-outlet>
+    </app-tab-container>
+</app-dashboard-layout>

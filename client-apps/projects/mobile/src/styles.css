@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* You can add global styles to this file, and also import other style files */
+html, body {
+    height: 100dvh;
+    overflow: hidden;
+    width: 100dvw;
+}
+
+body {
+    display: flex;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+    margin: 0;
+}

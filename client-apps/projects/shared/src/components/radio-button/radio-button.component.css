@@ -1,0 +1,24 @@
+label {
+  font-size: 16px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  margin-left: 8px;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #555;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+input[type="radio"]:checked {
+  background-color: #555;
+}

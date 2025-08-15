@@ -1,0 +1,35 @@
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 0 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: 2px solid #3498db;
+  background: none;
+  color: #3498db;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button.active {
+  background: #3498db;
+  color: white;
+}
+
+button:hover {
+  background: #2980b9;
+  color: white;
+}
+
+.screen-container {
+  margin-top: 20px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  min-height: 150px;
+  text-align: center;
+}

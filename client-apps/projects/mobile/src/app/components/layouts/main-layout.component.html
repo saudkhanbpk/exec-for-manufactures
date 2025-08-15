@@ -1,0 +1,19 @@
+<div class="flex flex-col h-full w-full">
+    <div class="flex flex-col flex-grow overflow-hidden">
+        <router-outlet></router-outlet>
+    </div>
+
+    <div class="tab-group-container flex">
+        <app-tab-group
+            [activeTab]="activeTab"
+            [tabs]="tabs"
+            (tabChange)="onTabChange($event)"
+        >
+            <app-floating-action-button
+                [size]="'small'"
+                (clicked)="onClickNewAssignment()"
+                class="absolute flex w-full items-center justify-center h-0"
+            ></app-floating-action-button>
+        </app-tab-group>
+    </div>
+</div>

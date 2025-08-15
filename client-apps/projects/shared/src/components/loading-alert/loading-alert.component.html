@@ -1,0 +1,5 @@
+<div class="loading-alert" *ngIf="isVisible" [ngStyle]="{ 'backgroundColor': backgroundColor, 'color': textColor }">
+  <div class="spinner"></div>
+  <p>{{ message }}</p>
+  <button *ngIf="showCloseButton" class="close-btn" (click)="dismiss()">✖</button>
+</div>

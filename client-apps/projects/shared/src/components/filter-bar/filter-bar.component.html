@@ -1,0 +1,9 @@
+<div class="filter-bar">
+  <div class="search-container">
+    <span class="search-icon">🔍</span>
+    <input type="text" [(ngModel)]="searchQuery" (input)="onSearchInput()" placeholder="Search by title or report ID" />
+  </div>
+  <button class="filter-button" (click)="onFilterClick()">
+    <span class="filter-icon">☰</span> Filters
+  </button>
+</div>

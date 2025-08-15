@@ -1,0 +1,16 @@
+<app-wrapper-conditional-elements
+    [element]="element"
+    [elementPath]="elementPath"
+    [indent]="indent"
+>
+    <div class="flex flex-col gap-4">
+        <div *ngFor="let child of elements">
+            <app-flow-element
+                [element]="child"
+                [elementPath]="getChildElementPath(child)"
+                [indent]="childElementIndent"
+            ></app-flow-element>
+        </div>
+        <ng-container #conditionalElementsContainer></ng-container>
+    </div>
+</app-wrapper-conditional-elements>

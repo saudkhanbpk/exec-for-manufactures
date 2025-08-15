@@ -1,0 +1,22 @@
+.settings {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 1;
+  /* Ensure buttons stay clickable */
+}
+
+.settings:hover {
+  background: #e0e0e0;
+}
+
+.gear-icon {
+  font-size: 16px;
+}

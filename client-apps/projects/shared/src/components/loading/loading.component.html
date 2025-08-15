@@ -1,0 +1,5 @@
+<div class="spinner-overlay" *ngIf="isVisible">
+  <div class="spinner" [ngStyle]="{ 'width': actualSize, 'height': actualSize, 'borderColor': color }"></div>
+  <p class="message">{{ message }}</p>
+  <button class="close-btn" (click)="hideSpinner()">✖</button>
+</div>

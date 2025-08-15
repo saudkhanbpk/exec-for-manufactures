@@ -1,0 +1,12 @@
+<app-wrapper-conditional-elements
+    [element]="element"
+    [elementPath]="elementPath"
+    [indent]="indent"
+>
+    <app-select-option-grid
+        [id]="element.id"
+        [options]="options"
+        [selectedOptions]="selectedOptions"
+        (onToggleOption)="selectOption($event)"
+    ></app-select-option-grid>
+</app-wrapper-conditional-elements>

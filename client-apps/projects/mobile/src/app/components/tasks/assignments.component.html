@@ -1,0 +1,11 @@
+<app-tab-container
+    [tabs]="tabs" 
+    [activeTab]="activeTab"
+    [showSearch]="false"
+    [spacedEvenly]="true"
+    (tabChange)="onTabChange($event)"
+>
+    <div class="flex flex-grow overflow-auto">
+        <router-outlet></router-outlet>
+    </div>
+</app-tab-container>

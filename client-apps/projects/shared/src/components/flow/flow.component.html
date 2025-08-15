@@ -1,0 +1,8 @@
+<div class="flex flex-col gap-4">
+    <app-flow-element
+        *ngFor="let element of elements"
+        [element]="element"
+        [elementPath]="[element.id]"
+        [indent]="0"
+    ></app-flow-element>
+</div>

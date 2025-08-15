@@ -1,0 +1,14 @@
+# npm
+dist/
+node_modules/
+package-lock.json
+
+# Linters and formatters
+.eslintcache
+
+# Code editors
+.idea
+
+# Code editor plugins
+.anima
+config.bat

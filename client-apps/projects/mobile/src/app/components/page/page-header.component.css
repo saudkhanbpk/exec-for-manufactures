@@ -1,0 +1,43 @@
+:host {
+    display: flex;
+    flex-grow: 1;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+    gap: 0.8rem;
+}
+
+.container h3 {
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
+.action {
+    display: flex;
+}
+
+.action button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.action-left {}
+
+.content {
+    align-items: center;
+    display: flex;
+    font-size: 1.6rem;
+    font-weight: 600;
+    flex-grow: 1;
+}
+
+.action-right {}

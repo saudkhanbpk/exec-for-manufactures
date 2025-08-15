@@ -1,0 +1,23 @@
+<div class="form-container" [formGroup]="form">
+  <label>Operator Name</label>
+  <input type="text" [value]="operatorName()" readonly />
+
+  <div class="date-time">
+    <div>
+      <label>Date</label>
+      <input type="date" formControlName="date" />
+    </div>
+    <div>
+      <label>Time</label>
+      <input type="time" formControlName="time" />
+    </div>
+  </div>
+
+  <label>Sign off</label>
+  <signature-pad [options]="signaturePadOptions"></signature-pad>
+
+  <div class="button-group">
+    <a href="#" (click)="clearSignature()">Clear</a>
+    <button (click)="submitForm()">Submit</button>
+  </div>
+</div>
